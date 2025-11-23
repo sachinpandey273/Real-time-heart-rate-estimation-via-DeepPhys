@@ -1,0 +1,10 @@
+streamlit>=1.25
+numpy
+scipy
+pandas
+opencv-python-headless>=4.5
+Pillow
+torch
+torchvision
+tqdm
+pyyaml
